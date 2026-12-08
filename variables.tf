@@ -233,7 +233,7 @@ variable "system_upgrade_controller_version" {
   description = "System Upgarde Controller version, see available versions https://github.com/rancher/system-upgrade-controller and https://github.com/rancher/charts/tree/dev-v2.16/charts/system-upgrade-controller"
   type        = string
   # renovate: datasource=helm registryUrl=https://charts.rancher.io packageName=system-upgrade-controller
-  default = "111.0.0"
+  default = "111.0.2"
 }
 
 variable "system_upgrade_controller_app_version" {
