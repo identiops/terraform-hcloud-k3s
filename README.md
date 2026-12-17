@@ -1087,6 +1087,15 @@ When encountering Ansible connection issues with the cluster:
 - [Terraform Module Registry](https://registry.terraform.io/)
 - [Terraform](https://www.terraform.io/docs/)
 
+## Contributing
+
+Contributions are welcome. Ensure that contributions are well-formated and
+limited to one change per PR. Especially AI-coded contributions need to be
+well-understood by the author and prepared to be readable. This configuration
+follow the
+[Opinionated Terraform Style Guide](https://davidguerrero.fr/blog/terraform-style-guide/).
+PRs that don't follow these rules will be closed without warning.
+
 ## Similar Projects
 
 - [hcloud-kube-hetzner](https://github.com/kube-hetzner/terraform-hcloud-kube-hetzner)
