@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [6.4.2] - 2026-12-17
+
+### Miscellaneous Tasks
+
+- [6bed399](https://github.com/identiops/terraform-hcloud-k3s/commit/6bed399ace994259672a53979e745eae164e4ba4) Update helm release cilium to v1.20.5
+- [d28fa9f](https://github.com/identiops/terraform-hcloud-k3s/commit/d28fa9fa9ecc0d151a84866f17c4de12b6871a41) Update terraform hcloud to ~> 1.71.0
+- [93003da](https://github.com/identiops/terraform-hcloud-k3s/commit/93003da3777bc1c702e38b92541da4a73b3dca7c) Update system-upgrade-controller to version 111.0.2
+- [2f12227](https://github.com/identiops/terraform-hcloud-k3s/commit/2f12227b45d707be0102d4e123bec0b83807cb8e) Update dependencies
+
 ## [6.4.1] - 2026-11-23
 
 ### Miscellaneous Tasks
